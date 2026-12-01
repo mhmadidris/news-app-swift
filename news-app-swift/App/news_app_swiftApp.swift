@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct news_app_swiftApp: App {
+struct NewsAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                CategoriesView()
+            }
         }
     }
 }
