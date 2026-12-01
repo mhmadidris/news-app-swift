@@ -1,0 +1,7 @@
+{
+    "sweetpad.build.destination": {
+        "id": "iossimulator-74D6F143-1501-492F-8D27-685CD27ACB68",
+        "type": "iOSSimulator"
+    },
+    "sweetpad.build.xcodeWorkspacePath": "news-app-swift.xcodeproj/project.xcworkspace"
+}
