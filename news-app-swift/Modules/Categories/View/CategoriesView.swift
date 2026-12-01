@@ -7,9 +7,14 @@
 
 import SwiftUI
 
+private let columns: [GridItem] = [
+    GridItem(.flexible()),
+    GridItem(.flexible())
+]
+
 struct CategoriesView: View {
 
-    private let columns = [
+    private let columns: [GridItem] = [
         GridItem(.flexible()),
         GridItem(.flexible())
     ]
@@ -41,9 +46,15 @@ struct CategoriesView: View {
                         icon: "cpu",
                         color: .purple
                     )
+
+                    CategoryCard(
+                        title: "Sports",
+                        icon: "trophy",
+                        color: .green
+                    )
                 }
             }
-            .padding()
+            .padding(16)
         }
     }
 }
