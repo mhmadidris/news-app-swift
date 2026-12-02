@@ -6,8 +6,13 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		097E2AA230BFA97C00178F45 /* Secrets.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		09474DE030BDD494005E7458 /* news-app-swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "news-app-swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		097E2AA130BFA97C00178F45 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -31,6 +36,7 @@
 			isa = PBXGroup;
 			children = (
 				09474DE230BDD494005E7458 /* news-app-swift */,
+				097E2AA130BFA97C00178F45 /* Secrets.xcconfig */,
 				09474DE130BDD494005E7458 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -102,6 +108,7 @@
 		09474DDE30BDD493005E7458 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				097E2AA230BFA97C00178F45 /* Secrets.xcconfig in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
@@ -117,6 +124,7 @@
 /* Begin XCBuildConfiguration section */
 		09474DE930BDD4A3005E7458 /* Debug configuration for PBXProject "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -181,6 +189,7 @@
 		};
 		09474DEA30BDD4A3005E7458 /* Release configuration for PBXProject "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -238,6 +247,7 @@
 		};
 		09474DEC30BDD4A3005E7458 /* Debug configuration for PBXNativeTarget "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -277,6 +287,7 @@
 		};
 		09474DED30BDD4A3005E7458 /* Release configuration for PBXNativeTarget "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
