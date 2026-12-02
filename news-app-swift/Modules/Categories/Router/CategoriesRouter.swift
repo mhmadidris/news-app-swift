@@ -16,6 +16,6 @@ struct CategoriesRouter {
 
     @ViewBuilder
     func makeSourcesView(for category: NewsCategory) -> some View {
-        Text("Sources: \(category.title)")   // sementara; diganti di Langkah 3
+        SourcesRouter.createModule(category: category)
     }
 }
