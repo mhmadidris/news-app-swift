@@ -1,5 +1,5 @@
 //
-//  Source.swift
+//  SourcesRouter.swift
 //  news-app-swift
 //
 //  Created by Idris on 02/12/26.
@@ -17,6 +17,6 @@ struct SourcesRouter {
 
     @ViewBuilder
     func makeArticlesView(for source: Source) -> some View {
-        Text("Articles: \(source.name)")   // sementara; diganti di Langkah 4
+        ArticlesRouter.createModule(source: source)
     }
 }
