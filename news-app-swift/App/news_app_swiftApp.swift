@@ -12,7 +12,7 @@ struct NewsAppApp: App {
     var body: some Scene {
         WindowGroup {
             NavigationStack {
-                CategoriesView()
+                CategoriesRouter.createModule()
             }
         }
     }

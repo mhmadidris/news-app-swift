@@ -7,22 +7,14 @@
 
 import SwiftUI
 
-private let columns: [GridItem] = [
-    GridItem(.flexible()),
-    GridItem(.flexible())
-]
-
 struct CategoriesView: View {
+    @State var presenter: CategoriesPresenter
 
-    private let columns: [GridItem] = [
-        GridItem(.flexible()),
-        GridItem(.flexible())
-    ]
+    private let columns = [GridItem(.flexible()), GridItem(.flexible())]
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-
                 Text("Discover")
                     .font(.largeTitle)
                     .fontWeight(.bold)
@@ -31,34 +23,28 @@ struct CategoriesView: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
 
-                LazyVGrid(
-                    columns: columns,
-                    spacing: 12
-                ) {
-                    CategoryCard(
-                        title: "Business",
-                        icon: "briefcase",
-                        color: .blue
-                    )
-
-                    CategoryCard(
-                        title: "Technology",
-                        icon: "cpu",
-                        color: .purple
-                    )
-
-                    CategoryCard(
-                        title: "Sports",
-                        icon: "trophy",
-                        color: .green
-                    )
+                LazyVGrid(columns: columns, spacing: 12) {
+                    ForEach(presenter.categories) { category in
+                        NavigationLink(value: category) {
+                            CategoryCard(title: category.title,
+                                         icon: category.icon,
+                                         color: category.color)
+                        }
+                        .buttonStyle(.plain)
+                    }
                 }
             }
             .padding(16)
         }
+        .navigationDestination(for: NewsCategory.self) { category in
+            presenter.destination(for: category)
+        }
+        .onAppear { presenter.onAppear() }
     }
 }
 
 #Preview {
-    CategoriesView()
+    NavigationStack {
+        CategoriesRouter.createModule()
+    }
 }
