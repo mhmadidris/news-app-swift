@@ -6,18 +6,27 @@
 	objectVersion = 110;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		097E2AA230BFA97C00178F45 /* Secrets.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
 		09474DE030BDD494005E7458 /* news-app-swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "news-app-swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		097E2AA130BFA97C00178F45 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		097E2AF130BFAD5A00178F45 /* Exceptions for "news-app-swift" folder in "news-app-swift" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 09474DDF30BDD493005E7458 /* news-app-swift */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		09474DE230BDD494005E7458 /* news-app-swift */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				097E2AF130BFAD5A00178F45 /* Exceptions for "news-app-swift" folder in "news-app-swift" target */,
+			);
 			path = "news-app-swift";
 			sourceTree = "<group>";
 		};
@@ -108,7 +117,6 @@
 		09474DDE30BDD493005E7458 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
-				097E2AA230BFA97C00178F45 /* Secrets.xcconfig in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
@@ -124,7 +132,6 @@
 /* Begin XCBuildConfiguration section */
 		09474DE930BDD4A3005E7458 /* Debug configuration for PBXProject "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -189,7 +196,6 @@
 		};
 		09474DEA30BDD4A3005E7458 /* Release configuration for PBXProject "news-app-swift" */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 097E2AA130BFA97C00178F45 /* Secrets.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -256,6 +262,7 @@
 				DEVELOPMENT_TEAM = 7MHVESCHG7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "news-app-swift/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "News App";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.magazines-and-newspapers";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -296,6 +303,7 @@
 				DEVELOPMENT_TEAM = 7MHVESCHG7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "news-app-swift/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "News App";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.magazines-and-newspapers";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
